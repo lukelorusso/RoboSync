@@ -73,6 +73,5 @@ title TRY AGAIN! -.-"
 echo CAN'T CONTINUE: you skipped the origin or destination folder, or they are THE SAME PATH!
 echo.
 :theEnd
-pause
 color 0a
 color

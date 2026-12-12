@@ -57,5 +57,3 @@ rsync -avh --progress --delete "$robosync_origin" "$robosync_destination"
 # Finished
 echo
 echo "I did my job! Check eventual error messages before. Bye! 😉"
-echo
-pause
